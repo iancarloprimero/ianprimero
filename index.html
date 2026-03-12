@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ian Carlo M. Primero — Registrar & Administrative Professional</title>
+  <meta name="description" content="Portfolio of Ian Carlo M. Primero, Registrar I at DepEd Tarlac Province. Expertise in student records, online learner systems, payroll, remittances, QuickBooks, Excel, and Microsoft Office." />
+  <meta name="author" content="Ian Carlo M. Primero" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ian Carlo M. Primero — Registrar & Administrative Professional" />
+  <meta property="og:description" content="Student records, online learner systems, payroll & remittances (BIR, Pag-IBIG, PhilHealth, GSIS), plus QuickBooks, MS Excel, and Microsoft Office." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_PH" />
+
+  <!-- JSON-LD Schema.org: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ian Carlo M. Primero",
+    "jobTitle": "Registrar I",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Anao",
+      "addressRegion": "Tarlac",
+      "addressCountry": "PH"
+    },
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity","name":"Lyceum Northwestern University"},
+      {"@type": "CollegeOrUniversity","name":"CIT Colleges of Paniqui Foundation, Inc."},
+      {"@type": "CollegeOrUniversity","name":"University of the East"}
+    ],
+    "description": "Public education professional specializing in student records, online learner systems, payroll, remittances, and productivity tools (QuickBooks, Excel, Office).",
+    "url": "https://example.com"
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg: #0b1020;
+      --card: #111936;
+      --text: #e9eefc;
+      --muted: #a7b1d6;
+      --accent: #5cc8ff;
+      --accent-2: #8be28b;
+      --border: #22305e;
+      --shadow: 0 10px 25px rgba(0,0,0,.35);
+    }
+    @media (prefers-color-scheme: light) {
+      :root{
+        --bg: #f7f9ff;
+        --card: #ffffff;
+        --text: #121521;
+        --muted: #495577;
+        --accent: #0b6dcb;
+        --accent-2: #0b9b6b;
+        --border: #e5e9f6;
+        --shadow: 0 10px 25px rgba(0,0,0,.08);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 10% 0%, rgba(92,200,255,0.12), transparent 60%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 18px;
+      align-items: center;
+      margin: 10px 0 26px;
+    }
+    .avatar {
+      width: 96px; height: 96px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid; place-items: center;
+      color: #fff; font-size: 36px; font-weight: 700;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .title h1 { margin: 0 0 4px; font-size: 28px; }
+    .title p { margin: 0; color: var(--muted); }
+    .tags {
+      margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .tag {
+      padding: 6px 10px; border: 1px solid var(--border); border-radius: 999px; font-size: 12.5px; color: var(--muted); background: color-mix(in oklab, var(--card), transparent 10%);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 22px;
+    }
+    @media (max-width: 900px){
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    section {
+      background: linear-gradient(180deg, color-mix(in oklab, var(--card), transparent 2%), color-mix(in oklab, var(--card), transparent 0%));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 18px;
+      box-shadow: var(--shadow);
+    }
+    section + section { margin-top: 18px; }
+    h2 {
+      margin: 0 0 10px; font-size: 20px; letter-spacing: .2px;
+    }
+    .muted { color: var(--muted); }
+
+    .list {
+      display: grid; gap: 12px;
+    }
+    .item h3{ margin:0 0 2px; font-size: 16.5px; }
+    .item .meta{ font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+    .item ul{ margin: 6px 0 0 18px; padding: 0; }
+    .item ul li { margin: 3px 0; }
+
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip {
+      border: 1px dashed var(--border);
+      padding: 8px 12px; border-radius: 10px; font-size: 13px; background: color-mix(in oklab, var(--card), transparent 6%);
+    }
+
+    .cta {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(180deg, color-mix(in oklab, var(--accent), transparent 0%), color-mix(in oklab, var(--accent), transparent 10%));
+      color: white; padding: 10px 14px; border-radius: 10px; border: none; cursor: pointer; text-decoration: none; font-weight: 600;
+      box-shadow: var(--shadow);
+    }
+    .btn.secondary {
+      background: none; color: var(--accent); border: 1px solid var(--accent);
+    }
+
+    footer {
+      text-align: center; color: var(--muted); margin-top: 26px; font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header aria-label="Header">
+      <div class="avatar" aria-hidden="true" title="Profile photo">
+        <!-- Replace with <img src="your-photo.jpg" alt="Ian Carlo M. Primero"> -->
+        IC
+      </div>
+      <div class="title">
+        <h1>Ian Carlo M. Primero</h1>
+        <p>Registrar I · Administrative Operations · Student Records & Online Learner Systems</p>
+        <div class="tags" aria-label="Quick facts">
+          <span class="tag">Anao, Tarlac, Philippines</span>
+          <span class="tag">DepEd Tarlac Province</span>
+          <span class="tag">Public Administration</span>
+        </div>
+        <div class="cta">
+          <a id="downloadResume" class="btn" href="#" role="button" aria-label="Download résumé as PDF">Download Résumé (PDF)</a>
+          <a class="btn secondary" href="mailto:your.email@example.com" aria-label="Email Ian">Email Me</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid" id="content">
+      <!-- Left column -->
+      <div>
+        <section aria-labelledby="about">
+          <h2 id="about">About</h2>
+          <p>
+            Hi, I’m <strong>Ian Carlo M. Primero</strong> from <strong>Anao, Tarlac, Philippines</strong>.
+            I specialize in student records management, data integrity, and end‑to‑end administrative operations
+            for public schools. With hands-on experience in bank transactions, payroll disbursement, and statutory
+            remittances (BIR, Pag-IBIG, PhilHealth, GSIS), I bring a detail‑oriented, service‑driven approach to
+            educational administration. Currently, I serve as <strong>Registrar I</strong>, managing student records
+            and online learner systems to support efficient, compliant, and learner‑centered processes.
+          </p>
+        </section>
+
+        <section aria-labelledby="experience">
+          <h2 id="experience">Experience</h2>
+          <div class="list">
+            <div class="item">
+              <h3>Registrar I</h3>
+              <div class="meta">DepEd Tarlac Province · 2016–Present</div>
+              <ul>
+                <li>Manages comprehensive <strong>student records</strong> lifecycle (admissions, grades, credentials, archiving).</li>
+                <li>Oversees and supports <strong>online learner systems</strong> and related digital workflows.</li>
+                <li>Coordinates with leadership and stakeholders to ensure data accuracy, compliance, and timely reporting.</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h3>Administrative Assistant II</h3>
+              <div class="meta">DepEd Tarlac Province · 2011–2016</div>
+              <ul>
+                <li>Handled <strong>bank transactions</strong> and <strong>payroll disbursements</strong> (including teacher salaries).</li>
+                <li>Prepared and processed <strong>BIR, Pag-IBIG, PhilHealth, GSIS</strong> remittances.</li>
+                <li>Supported administrative compliance and documentation across departments.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="education">
+          <h2 id="education">Education</h2>
+          <div class="list" role="list">
+            <div class="item" role="listitem">
+              <h3>Master of Public Administration</h3>
+              <div class="meta">Lyceum Northwestern University · 2021–2022</div>
+            </div>
+            <div class="item" role="listitem">
+              <h3>Bachelor in Elementary Education</h3>
+              <div class="meta">CIT Colleges of Paniqui Foundation, Inc. · 2012–2016</div>
+            </div>
+            <div class="item" role="listitem">
+              <h3>Associate in Computer Technology</h3>
+              <div class="meta">University of the East · 2004–2006</div>
+            </div>
+            <div class="item" role="listitem">
+              <h3>High School</h3>
+              <div class="meta">Anao National High School · 2000–2004</div>
+            </div>
+            <div class="item" role="listitem">
+              <h3>Elementary</h3>
+              <div class="meta">Anao Central Elementary School · 1994–2000</div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right column -->
+      <div>
+        <section aria-labelledby="skills">
+          <h2 id="skills">Skills</h2>
+          <div class="skills" aria-label="Skill list">
+            <span class="chip">Student Records Management</span>
+            <span class="chip">Registrar Operations</span>
+            <span class="chip">Online Learner Systems</span>
+            <span class="chip">Payroll & Disbursements</span>
+            <span class="chip">Bank Transactions</span>
+            <span class="chip">BIR Remittances</span>
+            <span class="chip">Pag-IBIG Remittances</span>
+            <span class="chip">PhilHealth Remittances</span>
+            <span class="chip">GSIS Remittances</span>
+            <!-- New expertise -->
+            <span class="chip">QuickBooks (Accounting)</span>
+            <span class="chip">Microsoft Excel (Advanced)</span>
+            <span class="chip">Microsoft Office (Word/PowerPoint/Excel)</span>
+            <!-- General strengths -->
+            <span class="chip">Data Integrity</span>
+            <span class="chip">Reporting & Documentation</span>
+            <span class="chip">Stakeholder Coordination</span>
+          </div>
+        </section>
+
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <p class="muted">Update these to your real contact details:</p>
+          <p>
+            <strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a><br />
+            <strong>Phone:</strong> <a href="tel:+639000000000">+63 900 000 0000</a><br />
+            <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/ian-primero" target="_blank" rel="noopener">linkedin.com/in/ian-primero</a>
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Ian Carlo M. Primero. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Quick note for résumé download (placeholder). I can generate a real PDF for you.
+    const dl = document.getElementById('downloadResume');
+    if (dl) {
+      dl.addEventListener('click', function(e){
+        e.preventDefault();
+        alert('Tip: Press Ctrl/Cmd+P in your browser and “Save as PDF” to export this page. Or tell me to generate a formatted PDF résumé for download.');
+      });
+    }
+  </script>
+</body>
+</html>
